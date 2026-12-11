@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDisplayName</key>
+    <string>Age Verification with Anti-Spoofing</string>
+    <key>NSCameraUsageDescription</key>
+    <string>The camera is used for the Age Verification with Anti-Spoofing check.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Photos are used to compare faces for the Age Verification with Anti-Spoofing check.</string>
+</dict>
+</plist>
